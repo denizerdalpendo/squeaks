@@ -14,6 +14,11 @@ export function Layout() {
               href="https://github.com/growthxai/squeaks"
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => {
+                window.pendo?.track("GitHub Link Clicked", {
+                  source: "header",
+                });
+              }}
             >
               GitHub
             </a>
