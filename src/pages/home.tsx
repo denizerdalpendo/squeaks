@@ -104,7 +104,15 @@ export default function Home() {
           <CardHeader>
             <div className="flex items-center justify-between">
               <CardTitle>Acme Corp Dashboard</CardTitle>
-              <Button variant="outline" size="sm">
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => {
+                  window.pendo?.track("New Project Clicked", {
+                    source: "example_dashboard",
+                  });
+                }}
+              >
                 + New Project
               </Button>
             </div>
