@@ -5,6 +5,12 @@ import "./app.css";
 import { Layout } from "./layout";
 import Home from "./pages/home";
 
+pendo.initialize({
+  visitor: {
+    id: "",
+  },
+});
+
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <BrowserRouter>
